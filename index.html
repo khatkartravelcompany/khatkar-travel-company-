@@ -8,31 +8,30 @@
   <meta name="description" content="Ultra-Premium Taxi, Chauffeur & Tour Services in Zirakpur & Chandigarh by Khatkar Travel Company">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cinzel:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cinzel:wght@600;700;800;900&display=swap" rel="stylesheet">
   
-  <!-- Dual High-Speed FontAwesome CDNs (So Icons Never Fail on Any Mobile Network) -->
+  <!-- Dual High-Speed FontAwesome CDNs -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/all.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
   
-  <link rel="icon" type="image/jpeg" href="IMG_5388.jpeg">
+  <!-- Updated Logo Favicon -->
+  <link rel="icon" type="image/jpeg" href="IMG_2637.jpeg">
 
   <style>
     :root {
-      /* Ultra-Luxury Navy Blue & White Theme */
-      --navy-deepest: #030b17;
-      --navy-royal: #07162c;
-      --navy-mid: #0f294a;
+      --navy-deepest: #040d1a;
+      --navy-royal: #091d3a;
+      --navy-mid: #102e59;
       --royal-accent: #1d4ed8;
       --sky-glow: #38bdf8;
       --gold-accent: #d4af37;
+      --gold-light: #f3d576;
       --pure-white: #ffffff;
-      --off-white: #f4f7fb;
+      --off-white: #f6f9fc;
       --text-dark: #07162c;
       --text-muted: #52637a;
-      --glass-white: rgba(255, 255, 255, 0.88);
-      --glass-navy: rgba(7, 22, 44, 0.92);
-      --shadow-luxury: 0 25px 60px rgba(3, 11, 23, 0.12);
-      --shadow-navy-glow: 0 18px 40px rgba(7, 22, 44, 0.35);
+      --shadow-luxury: 0 20px 50px rgba(4, 13, 26, 0.08);
+      --shadow-navy-glow: 0 22px 50px rgba(4, 13, 26, 0.32);
       --spring-easing: cubic-bezier(0.34, 1.56, 0.64, 1);
       --smooth-easing: cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -49,7 +48,7 @@
       color: var(--text-dark);
       font-family: 'Plus Jakarta Sans', sans-serif;
       overflow-x: hidden;
-      padding-top: 84px;
+      padding-top: 90px;
       -webkit-font-smoothing: antialiased;
       position: relative;
     }
@@ -59,7 +58,7 @@
     }
 
     /* =========================================
-       FLUID WATERY TEXT ANIMATION (HIGH CONTRAST)
+       REFINED LUXURY GRADIENT TEXT
        ========================================= */
     @keyframes wateryFlow {
       0% { background-position: 0% 50%; }
@@ -70,56 +69,46 @@
     .navy-gradient-text,
     .watery-text {
       background: linear-gradient(
-        110deg,
+        115deg,
         var(--navy-deepest) 0%,
-        var(--royal-accent) 28%,
-        #0284c7 48%,
-        var(--sky-glow) 55%,
-        var(--royal-accent) 75%,
+        var(--royal-accent) 35%,
+        #0284c7 55%,
         var(--navy-deepest) 100%
       );
-      background-size: 240% auto;
+      background-size: 220% auto;
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
-      animation: wateryFlow 4.5s ease-in-out infinite;
+      animation: wateryFlow 6s ease-in-out infinite;
       font-weight: 800;
       display: inline-block;
     }
 
     .watery-text-light {
       background: linear-gradient(
-        110deg,
+        115deg,
         #ffffff 0%,
-        var(--sky-glow) 30%,
-        #7dd3fc 50%,
-        #ffffff 70%,
-        var(--sky-glow) 100%
+        var(--gold-light) 35%,
+        var(--sky-glow) 65%,
+        #ffffff 100%
       );
-      background-size: 240% auto;
+      background-size: 220% auto;
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
-      animation: wateryFlow 4.5s ease-in-out infinite;
+      animation: wateryFlow 6s ease-in-out infinite;
       font-weight: 800;
       display: inline-block;
     }
 
-    .gold-gradient-text {
-      background: linear-gradient(135deg, #b8860b 0%, #ffd700 50%, #d4af37 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      font-weight: 800;
-    }
-
     .navy-luxury-btn {
-      background: linear-gradient(135deg, var(--navy-royal) 0%, var(--navy-mid) 50%, var(--royal-accent) 100%);
+      background: linear-gradient(135deg, var(--navy-deepest) 0%, var(--navy-royal) 55%, var(--royal-accent) 100%);
       color: var(--pure-white);
-      border: 1px solid rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       position: relative;
       overflow: hidden;
-      transition: all 0.45s var(--spring-easing);
-      box-shadow: 0 12px 28px rgba(7, 22, 44, 0.28);
+      transition: all 0.4s var(--spring-easing);
+      box-shadow: 0 12px 26px rgba(9, 29, 58, 0.25);
     }
 
     .navy-luxury-btn::after {
@@ -129,7 +118,7 @@
       left: -120%;
       width: 60%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
       transform: skewX(-25deg);
       transition: 0.7s ease;
     }
@@ -139,70 +128,64 @@
     }
 
     .navy-luxury-btn:hover {
-      transform: translateY(-3px) scale(1.01);
-      box-shadow: 0 18px 36px rgba(7, 22, 44, 0.42);
+      transform: translateY(-3px);
+      box-shadow: 0 18px 36px rgba(9, 29, 58, 0.38);
     }
 
     /* =========================================
-       GLOBAL POPUP ANIMATION SYSTEM (SCROLL & LOAD)
+       SCROLL REVEAL ANIMATIONS
        ========================================= */
     .popup-reveal {
       opacity: 0;
-      transform: scale(0.92) translateY(28px);
-      transition: opacity 0.65s var(--smooth-easing), transform 0.75s var(--spring-easing);
+      transform: translateY(24px);
+      transition: opacity 0.65s var(--smooth-easing), transform 0.75s var(--smooth-easing);
       will-change: opacity, transform;
     }
 
     .popup-reveal.active {
       opacity: 1;
-      transform: scale(1) translateY(0);
+      transform: translateY(0);
     }
 
     .popup-card-item {
       opacity: 0;
-      transform: scale(0.9) translateY(22px);
+      transform: translateY(18px);
       transition: opacity 0.55s var(--smooth-easing), transform 0.65s var(--spring-easing);
     }
 
     .popup-card-item.active {
       opacity: 1;
-      transform: scale(1) translateY(0);
+      transform: translateY(0);
     }
 
     @keyframes pulseRing {
-      0% { box-shadow: 0 0 0 0 rgba(7, 22, 44, 0.45); }
-      70% { box-shadow: 0 0 0 16px rgba(7, 22, 44, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(7, 22, 44, 0); }
+      0% { box-shadow: 0 0 0 0 rgba(9, 29, 58, 0.45); }
+      70% { box-shadow: 0 0 0 16px rgba(9, 29, 58, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(9, 29, 58, 0); }
     }
 
     @keyframes modalPopIn {
-      0% { opacity: 0; transform: scale(0.7) translateY(40px); }
+      0% { opacity: 0; transform: scale(0.85) translateY(30px); }
       100% { opacity: 1; transform: scale(1) translateY(0); }
     }
 
     /* =========================================
-       BACKGROUND SLIDESHOW WITH NAVY-WHITE MIST
+       BACKGROUND SLIDESHOW
        ========================================= */
     .bg-slideshow {
       position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
+      inset: 0;
       z-index: -2;
       overflow: hidden;
     }
 
     .bg-slide {
       position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
+      inset: 0;
       background-size: cover;
       background-position: center;
       opacity: 0;
-      transform: scale(1.08);
+      transform: scale(1.06);
       transition: opacity 1.8s ease-in-out, transform 6s ease-out;
     }
 
@@ -213,56 +196,52 @@
 
     .bg-overlay {
       position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
+      inset: 0;
       background: linear-gradient(180deg,
-        rgba(255, 255, 255, 0.88) 0%,
-        rgba(244, 247, 251, 0.84) 50%,
-        rgba(255, 255, 255, 0.92) 100%);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+        rgba(246, 249, 252, 0.91) 0%,
+        rgba(246, 249, 252, 0.87) 50%,
+        rgba(255, 255, 255, 0.94) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       z-index: -1;
     }
 
     /* =========================================
-       FLOATING NAVY & WHITE LUXURY NAVBAR
+       FLOATING LUXURY NAVBAR
        ========================================= */
     nav {
       position: fixed !important;
-      top: 12px !important;
+      top: 14px !important;
       left: 50% !important;
       transform: translateX(-50%) !important;
       width: 94% !important;
       max-width: 1240px;
       z-index: 1000 !important;
       background: rgba(255, 255, 255, 0.95) !important;
-      backdrop-filter: blur(25px);
-      -webkit-backdrop-filter: blur(25px);
-      padding: 10px 16px !important;
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      padding: 10px 18px !important;
       display: flex;
       justify-content: space-between;
       align-items: center;
       border-radius: 60px;
-      box-shadow: 0 12px 32px rgba(3, 11, 23, 0.1);
-      border: 1px solid rgba(7, 22, 44, 0.12);
-      transition: all 0.4s ease;
+      box-shadow: 0 12px 35px rgba(4, 13, 26, 0.08);
+      border: 1px solid rgba(9, 29, 58, 0.1);
     }
 
     .brand-logo-img {
-      width: 42px !important;
-      height: 42px !important;
+      width: 44px !important;
+      height: 44px !important;
       border-radius: 50% !important;
       object-fit: cover !important;
-      border: 2px solid var(--navy-royal) !important;
-      box-shadow: 0 4px 12px rgba(7, 22, 44, 0.2);
+      border: 2px solid var(--gold-accent) !important;
+      box-shadow: 0 4px 14px rgba(9, 29, 58, 0.22);
       flex-shrink: 0;
     }
 
     .nav-brand-title {
       font-weight: 900;
-      font-size: clamp(13px, 3.6vw, 16.5px);
+      font-size: clamp(13.5px, 3.6vw, 17px);
       font-family: 'Cinzel', serif;
       line-height: 1.15;
     }
@@ -278,23 +257,23 @@
       color: var(--navy-royal);
       font-weight: 700;
       font-size: 13.5px;
-      letter-spacing: 0.4px;
+      letter-spacing: 0.3px;
       transition: 0.3s;
       position: relative;
     }
 
-    .nav-links-desktop a::after {
+    .nav-links-desktop a:not(.navy-luxury-btn)::after {
       content: '';
       position: absolute;
       bottom: -5px;
       left: 0;
       width: 0;
       height: 2px;
-      background: var(--navy-royal);
+      background: var(--gold-accent);
       transition: 0.3s;
     }
 
-    .nav-links-desktop a:hover::after {
+    .nav-links-desktop a:not(.navy-luxury-btn):hover::after {
       width: 100%;
     }
 
@@ -305,89 +284,189 @@
     }
 
     /* =========================================
-       COMPACT HERO & SMALL SLEEK BOOKING FORM
+       UPGRADED SPLIT ROYAL HERO & BOOKING SECTION
        ========================================= */
-    .hero-compact-section {
-      max-width: 1180px;
-      margin: 2px auto 32px;
-      padding: 0 14px;
+    .hero-showcase-section {
+      max-width: 1200px;
+      margin: 12px auto 45px;
+      padding: 0 16px;
     }
 
-    .hero-mini-header {
-      text-align: center;
-      margin-bottom: 18px;
+    .hero-royal-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 36px;
+      align-items: center;
+      background: linear-gradient(145deg, var(--navy-deepest) 0%, var(--navy-royal) 60%, var(--navy-mid) 100%);
+      border-radius: 36px;
+      padding: 44px 40px;
+      box-shadow: var(--shadow-navy-glow);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-royal-grid::before {
+      content: '';
+      position: absolute;
+      top: -120px;
+      right: -100px;
+      width: 380px;
+      height: 380px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-left-content {
+      color: var(--pure-white);
+      text-align: left;
+      position: relative;
+      z-index: 2;
     }
 
     .hero-mini-badge {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      background: var(--navy-royal);
-      color: var(--pure-white);
-      padding: 5px 14px;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      color: var(--gold-light);
+      padding: 7px 16px;
       border-radius: 50px;
-      font-size: 9.5px;
+      font-size: 11px;
       font-weight: 800;
-      letter-spacing: 1.4px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
-      margin-bottom: 6px;
-      box-shadow: 0 6px 16px rgba(7, 22, 44, 0.2);
+      margin-bottom: 18px;
     }
 
-    .hero-mini-title {
-      font-size: clamp(20px, 4.4vw, 32px);
-      color: var(--navy-deepest);
-      line-height: 1.18;
+    .hero-main-heading {
+      font-size: clamp(28px, 4.2vw, 46px);
+      line-height: 1.16;
       font-weight: 900;
-      margin: 0;
+      margin-bottom: 16px;
+      color: var(--pure-white);
     }
 
+    .hero-sub-desc {
+      font-size: 15.5px;
+      line-height: 1.7;
+      color: #cbd5e1;
+      margin-bottom: 26px;
+      max-width: 520px;
+    }
+
+    .hero-trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .hero-trust-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 14px 12px;
+    }
+
+    .hero-trust-box strong {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 18px;
+      color: var(--gold-light);
+      margin-bottom: 2px;
+    }
+
+    .hero-trust-box span {
+      font-size: 11.5px;
+      color: #cbd5e1;
+      font-weight: 600;
+    }
+
+    .hero-pills-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .hero-pill-dark {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 7px 14px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--pure-white);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    @media (max-width: 920px) {
+      .hero-royal-grid {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+        gap: 28px;
+      }
+      .hero-left-content {
+        text-align: center;
+      }
+      .hero-sub-desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-pills-row {
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-trust-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 8px;
+      }
+      .hero-trust-box {
+        padding: 10px 8px;
+      }
+      .hero-trust-box strong {
+        font-size: 15px;
+      }
+    }
+
+    /* Booking Card Inside Hero */
     .booking-compact-card {
-      background: linear-gradient(165deg, #ffffff 0%, #f5f9ff 100%);
-      border-radius: 26px;
-      padding: 24px 16px 18px;
+      background: linear-gradient(165deg, #ffffff 0%, #f7faff 100%);
+      border-radius: 28px;
+      padding: 26px 20px 20px;
       width: 100%;
-      max-width: 425px;
+      max-width: 440px;
       margin: 0 auto;
-      border: 1.5px solid rgba(29, 78, 216, 0.16);
-      box-shadow: 0 20px 50px rgba(7, 22, 44, 0.15);
+      border: 2px solid rgba(212, 175, 55, 0.45);
+      box-shadow: 0 25px 55px rgba(0, 0, 0, 0.35);
       position: relative;
-    }
-
-    .booking-compact-card::before {
-      content: '';
-      position: absolute;
-      inset: -1.5px;
-      border-radius: 27px;
-      padding: 1.5px;
-      background: linear-gradient(135deg, var(--navy-royal), var(--sky-glow), var(--gold-accent), var(--navy-royal));
-      background-size: 300% 300%;
-      animation: wateryFlow 6s ease infinite;
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      pointer-events: none;
+      z-index: 2;
     }
 
     .compact-top-badge {
       position: absolute;
-      top: -12px;
+      top: -13px;
       left: 50%;
       transform: translateX(-50%);
       background: linear-gradient(135deg, var(--navy-deepest), var(--navy-royal));
-      color: var(--pure-white);
+      color: var(--gold-light);
       padding: 5px 16px;
       border-radius: 30px;
-      font-size: 9.5px;
+      font-size: 10px;
       font-weight: 800;
       letter-spacing: 1.5px;
       text-transform: uppercase;
-      border: 1.5px solid var(--pure-white);
+      border: 1.5px solid var(--gold-accent);
       white-space: nowrap;
       display: flex;
       align-items: center;
       gap: 6px;
-      box-shadow: 0 6px 14px rgba(7, 22, 44, 0.25);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
     }
 
     .live-dot {
@@ -402,16 +481,16 @@
     .compact-trip-tabs {
       display: flex;
       gap: 5px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       background: var(--off-white);
       padding: 4px;
       border-radius: 40px;
-      border: 1px solid rgba(7, 22, 44, 0.09);
+      border: 1px solid rgba(9, 29, 58, 0.1);
     }
 
     .trip-btn {
       flex: 1;
-      padding: 7px 6px;
+      padding: 8px 6px;
       border-radius: 40px;
       font-weight: 800;
       cursor: pointer;
@@ -424,28 +503,28 @@
     }
 
     .trip-btn.active {
-      background: linear-gradient(135deg, var(--navy-royal), var(--royal-accent));
+      background: linear-gradient(135deg, var(--navy-deepest), var(--royal-accent));
       color: var(--pure-white);
-      box-shadow: 0 5px 14px rgba(7, 22, 44, 0.22);
+      box-shadow: 0 5px 14px rgba(9, 29, 58, 0.25);
     }
 
     .compact-chips-bar {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 5px;
+      gap: 6px;
       flex-wrap: wrap;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .compact-chip {
-      font-size: 10px;
+      font-size: 10.5px;
       font-weight: 700;
-      padding: 4px 9px;
+      padding: 5px 10px;
       border-radius: 20px;
-      background: rgba(7, 22, 44, 0.05);
+      background: rgba(9, 29, 58, 0.05);
       color: var(--navy-royal);
-      border: 1px solid rgba(7, 22, 44, 0.1);
+      border: 1px solid rgba(9, 29, 58, 0.1);
       cursor: pointer;
       transition: 0.25s ease;
     }
@@ -457,22 +536,20 @@
 
     .compact-field {
       position: relative;
-      margin-bottom: 8px;
+      margin-bottom: 9px;
       width: 100%;
       min-width: 0;
       overflow: hidden;
     }
 
-    .compact-field i,
     .compact-field svg.field-svg {
       position: absolute;
       top: 50%;
-      left: 12px;
+      left: 13px;
       transform: translateY(-50%);
       color: var(--navy-royal);
-      font-size: 12.5px;
-      width: 14px;
-      height: 14px;
+      width: 15px;
+      height: 15px;
       z-index: 2;
       pointer-events: none;
     }
@@ -485,13 +562,13 @@
       box-sizing: border-box;
       -webkit-appearance: none;
       appearance: none;
-      height: 40px;
-      padding: 7px 10px 7px 34px;
-      border-radius: 13px;
-      border: 1.2px solid rgba(7, 22, 44, 0.12);
+      height: 42px;
+      padding: 8px 12px 8px 36px;
+      border-radius: 14px;
+      border: 1.5px solid rgba(9, 29, 58, 0.12);
       background: var(--pure-white);
       color: var(--navy-deepest);
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 600;
       font-family: inherit;
       text-align: left;
@@ -511,26 +588,26 @@
     .compact-input:focus {
       outline: none;
       border-color: var(--royal-accent);
-      box-shadow: 0 5px 14px rgba(29, 78, 216, 0.12);
+      box-shadow: 0 5px 14px rgba(29, 78, 216, 0.14);
     }
 
     .compact-grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
+      gap: 9px;
       width: 100%;
     }
 
     .compact-submit-btn {
       width: 100%;
-      height: 42px;
+      height: 45px;
       border-radius: 40px;
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 800;
       cursor: pointer;
       letter-spacing: 1.3px;
       text-transform: uppercase;
-      margin-top: 2px;
+      margin-top: 4px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -541,52 +618,12 @@
       display: flex;
       justify-content: space-around;
       align-items: center;
-      margin-top: 11px;
-      padding-top: 9px;
-      border-top: 1px dashed rgba(7, 22, 44, 0.12);
-      font-size: 10px;
-      font-weight: 700;
-      color: var(--text-muted);
-    }
-
-    /* Relocated Welcome Strip Below Booking Card */
-    .relocated-intro-strip {
-      max-width: 760px;
-      margin: 16px auto 0;
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(7, 22, 44, 0.08);
-      border-radius: 20px;
-      padding: 14px 16px;
-      text-align: center;
-      box-shadow: 0 8px 24px rgba(3, 11, 23, 0.05);
-    }
-
-    .relocated-intro-text {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      line-height: 1.5;
-      margin-bottom: 10px;
-    }
-
-    .relocated-pills-row {
-      display: flex;
-      justify-content: center;
-      gap: 7px;
-      flex-wrap: wrap;
-    }
-
-    .mini-trust-pill {
-      background: var(--off-white);
-      border: 1px solid rgba(7, 22, 44, 0.09);
-      padding: 5px 11px;
-      border-radius: 30px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(9, 29, 58, 0.14);
       font-size: 10.5px;
       font-weight: 700;
-      color: var(--navy-royal);
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
+      color: var(--text-muted);
     }
 
     /* =========================================
@@ -610,13 +647,13 @@
       color: inherit;
       flex: 0 0 140px;
       text-align: center;
-      transition: all 0.5s var(--spring-easing);
+      transition: all 0.45s var(--spring-easing);
       display: block;
       cursor: pointer;
     }
 
     .trending-circle-card:hover {
-      transform: translateY(-14px) scale(1.06);
+      transform: translateY(-12px) scale(1.05);
     }
 
     .trending-circle-img {
@@ -625,11 +662,11 @@
       border-radius: 50%;
       overflow: hidden;
       border: 4px solid var(--pure-white);
-      box-shadow: 0 15px 35px rgba(7, 22, 44, 0.18);
+      box-shadow: 0 15px 35px rgba(9, 29, 58, 0.16);
       margin: 0 auto;
       position: relative;
-      transition: 0.45s var(--spring-easing);
-      outline: 2px solid rgba(7, 22, 44, 0.15);
+      transition: 0.4s var(--spring-easing);
+      outline: 2px solid rgba(9, 29, 58, 0.14);
     }
 
     .trending-circle-img img {
@@ -640,17 +677,17 @@
     }
 
     .trending-circle-card:hover .trending-circle-img img {
-      transform: scale(1.15);
+      transform: scale(1.14);
     }
 
     .trending-circle-card:hover .trending-circle-img {
       border-color: var(--navy-royal);
       outline-color: var(--gold-accent);
-      box-shadow: 0 22px 45px rgba(7, 22, 44, 0.35);
+      box-shadow: 0 22px 45px rgba(9, 29, 58, 0.32);
     }
 
     /* =========================================
-       NEW SECTION 1: WHAT'S YOUR TRAVEL VIBE?
+       WHAT'S YOUR TRAVEL VIBE?
        ========================================= */
     .vibe-filter-bar {
       display: flex;
@@ -663,13 +700,13 @@
     .vibe-tab-btn {
       padding: 13px 24px;
       border-radius: 50px;
-      border: 1.5px solid rgba(7, 22, 44, 0.12);
+      border: 1.5px solid rgba(9, 29, 58, 0.12);
       background: var(--off-white);
       color: var(--navy-royal);
       font-weight: 800;
       font-size: 13.5px;
       cursor: pointer;
-      transition: all 0.4s var(--spring-easing);
+      transition: all 0.35s var(--spring-easing);
       display: inline-flex;
       align-items: center;
       gap: 8px;
@@ -678,11 +715,11 @@
 
     .vibe-tab-btn.active,
     .vibe-tab-btn:hover {
-      background: linear-gradient(135deg, var(--navy-royal), var(--royal-accent));
+      background: linear-gradient(135deg, var(--navy-deepest), var(--royal-accent));
       color: var(--pure-white);
       border-color: transparent;
       transform: translateY(-3px);
-      box-shadow: 0 14px 28px rgba(7, 22, 44, 0.25);
+      box-shadow: 0 14px 28px rgba(9, 29, 58, 0.24);
     }
 
     .vibe-destinations-grid {
@@ -696,19 +733,19 @@
       background: var(--off-white);
       border-radius: 28px;
       overflow: hidden;
-      border: 1.5px solid rgba(7, 22, 44, 0.08);
-      transition: all 0.45s var(--spring-easing);
+      border: 1.5px solid rgba(9, 29, 58, 0.08);
+      transition: all 0.4s var(--spring-easing);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      box-shadow: 0 14px 35px rgba(3, 11, 23, 0.06);
+      box-shadow: 0 12px 32px rgba(4, 13, 26, 0.05);
     }
 
     .vibe-card:hover {
       transform: translateY(-10px);
       border-color: var(--navy-royal);
       background: var(--pure-white);
-      box-shadow: 0 25px 55px rgba(7, 22, 44, 0.18);
+      box-shadow: 0 24px 50px rgba(9, 29, 58, 0.16);
     }
 
     .vibe-card-img {
@@ -725,16 +762,16 @@
     }
 
     .vibe-card:hover .vibe-card-img img {
-      transform: scale(1.1);
+      transform: scale(1.08);
     }
 
     .vibe-tag-pill {
       position: absolute;
       top: 14px;
       left: 14px;
-      background: rgba(7, 22, 44, 0.88);
+      background: rgba(4, 13, 26, 0.88);
       backdrop-filter: blur(8px);
-      color: var(--sky-glow);
+      color: var(--gold-light);
       padding: 6px 14px;
       border-radius: 30px;
       font-size: 11px;
@@ -747,7 +784,7 @@
       position: absolute;
       bottom: 12px;
       right: 12px;
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.95);
       color: var(--navy-deepest);
       padding: 5px 12px;
       border-radius: 20px;
@@ -777,11 +814,11 @@
       justify-content: space-between;
       align-items: center;
       padding-top: 14px;
-      border-top: 1px solid rgba(7, 22, 44, 0.08);
+      border-top: 1px solid rgba(9, 29, 58, 0.08);
     }
 
     /* =========================================
-       NEW SECTION 2: SIMPLE ROYAL ITINERARY (ALL 9 PLACES)
+       SIMPLE ROYAL ITINERARY
        ========================================= */
     .itinerary-tabs-scroll {
       display: flex;
@@ -855,18 +892,18 @@
     }
 
     .itin-step-card {
-      background: rgba(3, 11, 23, 0.55);
+      background: rgba(4, 13, 26, 0.55);
       border: 1px solid rgba(56, 189, 248, 0.25);
       border-radius: 24px;
       padding: 26px 22px;
       position: relative;
-      transition: 0.4s var(--spring-easing);
+      transition: 0.35s var(--spring-easing);
     }
 
     .itin-step-card:hover {
       transform: translateY(-6px);
-      border-color: var(--sky-glow);
-      background: rgba(3, 11, 23, 0.75);
+      border-color: var(--gold-light);
+      background: rgba(4, 13, 26, 0.78);
     }
 
     .itin-time-badge {
@@ -885,7 +922,7 @@
     }
 
     /* =========================================
-       NEW SECTION 3: INSIDE YOUR ROYAL CABIN
+       INSIDE YOUR ROYAL CABIN
        ========================================= */
     .cabin-grid {
       display: grid;
@@ -908,10 +945,10 @@
 
     .cabin-perk-card {
       background: linear-gradient(155deg, var(--off-white) 0%, #ffffff 100%);
-      border: 1.5px solid rgba(7, 22, 44, 0.08);
+      border: 1.5px solid rgba(9, 29, 58, 0.08);
       border-radius: 28px;
       padding: 32px 26px;
-      transition: all 0.45s var(--spring-easing);
+      transition: all 0.4s var(--spring-easing);
       position: relative;
       overflow: hidden;
     }
@@ -919,21 +956,21 @@
     .cabin-perk-card:hover {
       transform: translateY(-10px);
       border-color: var(--navy-royal);
-      box-shadow: 0 24px 50px rgba(7, 22, 44, 0.14);
+      box-shadow: 0 24px 50px rgba(9, 29, 58, 0.14);
     }
 
     .cabin-icon-box {
       width: 60px;
       height: 60px;
       border-radius: 20px;
-      background: linear-gradient(135deg, var(--navy-royal), var(--royal-accent));
+      background: linear-gradient(135deg, var(--navy-deepest), var(--royal-accent));
       color: var(--pure-white);
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 24px;
       margin-bottom: 20px;
-      box-shadow: 0 12px 24px rgba(7, 22, 44, 0.22);
+      box-shadow: 0 12px 24px rgba(9, 29, 58, 0.22);
     }
 
     .cabin-perk-tag {
@@ -960,9 +997,9 @@
       display: block;
       text-decoration: none;
       background: var(--navy-deepest);
-      box-shadow: 0 20px 45px rgba(3, 11, 23, 0.15);
+      box-shadow: 0 20px 45px rgba(4, 13, 26, 0.14);
       border: 3px solid var(--pure-white);
-      transition: all 0.55s var(--spring-easing);
+      transition: all 0.45s var(--spring-easing);
     }
 
     .luxury-tour-card img {
@@ -976,9 +1013,9 @@
       position: absolute;
       top: 20px;
       left: 20px;
-      background: rgba(7, 22, 44, 0.88);
+      background: rgba(4, 13, 26, 0.88);
       backdrop-filter: blur(10px);
-      color: var(--pure-white);
+      color: var(--gold-light);
       padding: 7px 16px;
       border-radius: 30px;
       font-size: 11px;
@@ -1005,13 +1042,13 @@
       cursor: pointer;
       z-index: 3;
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
-      transition: 0.4s var(--spring-easing);
+      transition: 0.35s var(--spring-easing);
     }
 
     .tour-quick-btn:hover {
       background: var(--navy-royal);
       color: var(--pure-white);
-      transform: scale(1.15) rotate(12deg);
+      transform: scale(1.14) rotate(12deg);
     }
 
     .luxury-tour-overlay {
@@ -1019,21 +1056,21 @@
       bottom: 0;
       left: 0;
       right: 0;
-      background: linear-gradient(to top, rgba(3, 11, 23, 0.98) 0%, rgba(7, 22, 44, 0.78) 55%, transparent 100%);
+      background: linear-gradient(to top, rgba(4, 13, 26, 0.98) 0%, rgba(9, 29, 58, 0.78) 55%, transparent 100%);
       padding: 45px 28px 28px;
       color: var(--pure-white);
       transition: 0.45s ease;
     }
 
     .luxury-tour-card:hover {
-      transform: translateY(-14px) scale(1.02);
-      box-shadow: 0 30px 65px rgba(7, 22, 44, 0.35);
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 30px 65px rgba(9, 29, 58, 0.32);
       border-color: var(--navy-royal);
     }
 
     .luxury-tour-card:hover img {
-      transform: scale(1.1);
-      opacity: 0.85;
+      transform: scale(1.08);
+      opacity: 0.88;
     }
 
     /* =========================================
@@ -1044,7 +1081,7 @@
       margin: 50px auto;
       padding: 75px 35px;
       background: var(--pure-white);
-      border: 1px solid rgba(7, 22, 44, 0.08);
+      border: 1px solid rgba(9, 29, 58, 0.08);
       border-radius: 40px;
       box-shadow: var(--shadow-luxury);
       position: relative;
@@ -1071,13 +1108,13 @@
       margin-bottom: 14px;
       padding: 7px 20px;
       border-radius: 30px;
-      background: rgba(7, 22, 44, 0.06);
+      background: rgba(9, 29, 58, 0.06);
       color: var(--navy-royal);
     }
 
     .bc-section-navy .bc-kicker {
       background: rgba(255, 255, 255, 0.1);
-      color: var(--sky-glow);
+      color: var(--gold-light);
     }
 
     .bc-section-head h2 {
@@ -1118,16 +1155,16 @@
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 26px;
       padding: 28px 24px;
-      transition: 0.45s var(--spring-easing);
+      transition: 0.4s var(--spring-easing);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
 
     .route-card:hover {
-      transform: translateY(-10px) scale(1.03);
+      transform: translateY(-10px) scale(1.02);
       background: rgba(255, 255, 255, 0.12);
-      border-color: var(--sky-glow);
+      border-color: var(--gold-light);
     }
 
     .route-cities {
@@ -1144,7 +1181,7 @@
       font-family: 'Cinzel', serif;
       font-size: 26px;
       font-weight: 800;
-      color: var(--sky-glow);
+      color: var(--gold-light);
       margin: 10px 0 18px;
     }
 
@@ -1162,19 +1199,19 @@
       text-decoration: none;
       color: var(--text-dark);
       background: var(--off-white);
-      border: 1.5px solid rgba(7, 22, 44, 0.07);
+      border: 1.5px solid rgba(9, 29, 58, 0.07);
       border-radius: 26px;
       padding: 32px 24px;
       min-height: 230px;
-      transition: all 0.45s var(--spring-easing);
+      transition: all 0.4s var(--spring-easing);
     }
 
     .bc-feature-card:hover {
-      transform: translateY(-12px) scale(1.03);
+      transform: translateY(-10px) scale(1.02);
       background: var(--navy-royal);
       color: var(--pure-white);
       border-color: var(--navy-royal);
-      box-shadow: 0 22px 45px rgba(7, 22, 44, 0.28);
+      box-shadow: 0 22px 45px rgba(9, 29, 58, 0.26);
     }
 
     .bc-feature-card h3 {
@@ -1205,7 +1242,7 @@
       color: var(--pure-white);
       font-size: 25px;
       margin-bottom: 22px;
-      transition: 0.45s var(--spring-easing);
+      transition: 0.4s var(--spring-easing);
     }
 
     .bc-feature-card:hover .bc-feature-icon {
@@ -1216,18 +1253,18 @@
 
     .bc-review-card {
       background: var(--off-white);
-      border: 1.5px solid rgba(7, 22, 44, 0.08);
+      border: 1.5px solid rgba(9, 29, 58, 0.08);
       border-radius: 26px;
       padding: 32px 25px;
-      transition: 0.45s var(--spring-easing);
+      transition: 0.4s var(--spring-easing);
       position: relative;
     }
 
     .bc-review-card:hover {
-      transform: translateY(-10px) scale(1.03);
+      transform: translateY(-10px) scale(1.02);
       background: var(--pure-white);
       border-color: var(--navy-royal);
-      box-shadow: 0 20px 45px rgba(7, 22, 44, 0.12);
+      box-shadow: 0 20px 45px rgba(9, 29, 58, 0.12);
     }
 
     .bc-stars {
@@ -1238,7 +1275,7 @@
     }
 
     /* =========================================
-       STATS SECTION (ROYAL NAVY GLASS)
+       STATS SECTION
        ========================================= */
     .premium-stats-wrapper {
       background: linear-gradient(135deg, var(--navy-deepest), var(--navy-royal));
@@ -1268,17 +1305,17 @@
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 28px;
       padding: 38px 20px;
-      transition: 0.45s var(--spring-easing);
+      transition: 0.4s var(--spring-easing);
     }
 
     .stat-glass-card:hover {
       background: var(--pure-white);
-      transform: translateY(-12px) scale(1.04);
+      transform: translateY(-10px) scale(1.03);
     }
 
     .stat-icon {
       font-size: 36px;
-      color: var(--sky-glow);
+      color: var(--gold-light);
       margin-bottom: 16px;
       transition: 0.3s;
     }
@@ -1312,7 +1349,7 @@
        ========================================= */
     .faq-item {
       background: var(--off-white);
-      border: 1.5px solid rgba(7, 22, 44, 0.08);
+      border: 1.5px solid rgba(9, 29, 58, 0.08);
       border-radius: 22px;
       margin-bottom: 16px;
       overflow: hidden;
@@ -1348,7 +1385,7 @@
     .faq-item.open {
       background: var(--pure-white);
       border-color: var(--navy-royal);
-      box-shadow: 0 12px 30px rgba(7, 22, 44, 0.08);
+      box-shadow: 0 12px 30px rgba(9, 29, 58, 0.08);
     }
 
     .faq-item.open .faq-answer {
@@ -1361,11 +1398,8 @@
        ========================================= */
     .luxury-modal-backdrop {
       position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(3, 11, 23, 0.78);
+      inset: 0;
+      background: rgba(4, 13, 26, 0.78);
       backdrop-filter: blur(12px);
       z-index: 99999;
       display: none;
@@ -1388,7 +1422,7 @@
       box-shadow: 0 35px 90px rgba(0, 0, 0, 0.5);
       position: relative;
       text-align: center;
-      animation: modalPopIn 0.5s var(--spring-easing) forwards;
+      animation: modalPopIn 0.45s var(--spring-easing) forwards;
     }
 
     /* =========================================
@@ -1399,7 +1433,7 @@
       color: #cbd5e1;
       padding: 80px 25px 35px;
       margin-top: 70px;
-      border-top: 4px solid var(--navy-royal);
+      border-top: 4px solid var(--gold-accent);
     }
 
     .bc-footer-grid {
@@ -1414,7 +1448,7 @@
       color: var(--pure-white);
       font-size: 18px;
       margin: 0 0 20px;
-      border-bottom: 2px solid var(--sky-glow);
+      border-bottom: 2px solid var(--gold-accent);
       padding-bottom: 10px;
       display: inline-block;
     }
@@ -1467,7 +1501,7 @@
 
 <body>
 
-  <!-- Background Slideshow (All 7 Original Images Preserved) -->
+  <!-- Background Slideshow -->
   <div class="bg-slideshow">
     <div class="bg-slide active" style="background-image: url('IMG_4500.jpeg');"></div>
     <div class="bg-slide" style="background-image: url('IMG_4502.jpeg');"></div>
@@ -1479,21 +1513,21 @@
   </div>
   <div class="bg-overlay"></div>
 
-  <!-- Loading Screen -->
-  <div id="loading-screen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: var(--navy-deepest); display: flex; justify-content: center; align-items: center; z-index: 999999; transition: opacity 0.65s ease, visibility 0.65s ease;">
+  <!-- Loading Screen (Updated Logo IMG_2637.jpeg) -->
+  <div id="loading-screen" style="position: fixed; inset: 0; background: var(--navy-deepest); display: flex; justify-content: center; align-items: center; z-index: 999999; transition: opacity 0.65s ease, visibility 0.65s ease;">
     <div style="display: flex; flex-direction: column; align-items: center; text-align: center;">
-      <div style="position: relative; margin-bottom: 24px; padding: 6px; border-radius: 50%; border: 2px dashed var(--sky-glow);">
-        <img src="IMG_5388.jpeg" alt="Khatkar Travel Company" style="width: 110px; height: 110px; object-fit: cover; border-radius: 50%; border: 3px solid var(--pure-white);">
+      <div style="position: relative; margin-bottom: 24px; padding: 6px; border-radius: 50%; border: 2px dashed var(--gold-accent);">
+        <img src="IMG_2637.jpeg" alt="Khatkar Travel Company" style="width: 112px; height: 112px; object-fit: cover; border-radius: 50%; border: 3px solid var(--pure-white);">
       </div>
       <div class="watery-text-light" style="font-family: 'Cinzel', serif; font-size: 26px; font-weight: 800; letter-spacing: 3px; margin-bottom: 8px;">KHATKAR TRAVEL COMPANY</div>
-      <div style="font-size: 12px; text-transform: uppercase; letter-spacing: 6px; color: var(--sky-glow); font-weight: 700;">Zirakpur • Royal Fleet</div>
+      <div style="font-size: 12px; text-transform: uppercase; letter-spacing: 6px; color: var(--gold-light); font-weight: 700;">Zirakpur • Royal Fleet</div>
     </div>
   </div>
 
-  <!-- Floating Royal Navy & White Navbar -->
+  <!-- Floating Royal Navy & White Navbar (Updated Logo IMG_2637.jpeg) -->
   <nav>
-    <a href="index.html" style="display: flex; align-items: center; text-decoration: none; gap: 10px; min-width: 0;">
-      <img src="IMG_5388.jpeg" alt="Khatkar Travel Company Logo" class="brand-logo-img">
+    <a href="index.html" style="display: flex; align-items: center; text-decoration: none; gap: 11px; min-width: 0;">
+      <img src="IMG_2637.jpeg" alt="Khatkar Travel Company Logo" class="brand-logo-img">
       <div style="display: flex; flex-direction: column; min-width: 0;">
         <span class="watery-text nav-brand-title">Khatkar Travel Company</span>
         <span style="font-size: 9.5px; letter-spacing: 2px; color: var(--royal-accent); font-weight: 800;">ZIRAKPUR • LUXURY FLEET</span>
@@ -1513,8 +1547,7 @@
       </a>
     </div>
 
-    <!-- Built-In SVG Hamburger Menu Icon (Never Disappears) -->
-    <div onclick="openMenu()" style="width: 42px; height: 42px; flex-shrink: 0; background: var(--navy-royal); border-radius: 50%; display: flex; justify-content: center; align-items: center; color: var(--pure-white); cursor: pointer; box-shadow: 0 6px 16px rgba(7, 22, 44, 0.25); transition: 0.3s;">
+    <div onclick="openMenu()" style="width: 42px; height: 42px; flex-shrink: 0; background: var(--navy-royal); border-radius: 50%; display: flex; justify-content: center; align-items: center; color: var(--pure-white); cursor: pointer; box-shadow: 0 6px 16px rgba(9, 29, 58, 0.25); transition: 0.3s;">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
         <line x1="3" y1="6" x2="21" y2="6"></line>
         <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -1523,130 +1556,144 @@
     </div>
   </nav>
 
-  <!-- COMPACT HERO + SMALL SLEEK BOOKING SECTION (BOOKING FORM RIGHT AT THE TOP) -->
-  <section id="book" class="hero-compact-section popup-reveal">
-    <!-- Tiny 2-Line Header Above Form -->
-    <div class="hero-mini-header">
-      <div class="hero-mini-badge">
-        <span>👑</span> #1 Chauffeur Service in Tricity
-      </div>
-      <h1 class="hero-mini-title">
-        Travel in <span class="watery-text">Royal Navy Elegance</span>
-      </h1>
-    </div>
-
-    <!-- Sleek, Small & Beautiful Booking Form right at the top -->
-    <div class="booking-compact-card popup-card-item">
-      <div class="compact-top-badge">
-        <span class="live-dot"></span> Instant VIP Dispatch
-      </div>
-
-      <div style="text-align: center; margin-bottom: 12px; margin-top: 2px;">
-        <h2 style="font-size: 20px; font-weight: 800; color: var(--navy-deepest); margin: 0; font-family: 'Cinzel', serif;">
-          Reserve Your <span class="watery-text">Luxury Cab</span>
-        </h2>
-        <p style="font-size: 11.5px; color: var(--text-muted); margin-top: 2px; font-weight: 600;">
-          60-Second WhatsApp & Call Confirmation
+  <!-- UPGRADED SPLIT ROYAL HERO & INSTANT BOOKING SECTION -->
+  <section id="book" class="hero-showcase-section popup-reveal">
+    <div class="hero-royal-grid">
+      
+      <!-- Left Side: Royal Editorial Showcase -->
+      <div class="hero-left-content">
+        <div class="hero-mini-badge">
+          <span>👑</span> #1 Chauffeur Service in Tricity
+        </div>
+        <h1 class="hero-main-heading">
+          Travel in <span class="watery-text-light">Royal Navy Elegance</span>
+        </h1>
+        <p class="hero-sub-desc">
+          Experience spotless luxury sedans, Innova Crysta SUVs & Force Urbania cruisers driven by background-verified hill chauffeurs across North India.
         </p>
-      </div>
 
-      <div class="compact-trip-tabs">
-        <button type="button" class="trip-btn active" data-trip="One Way">One Way</button>
-        <button type="button" class="trip-btn" data-trip="Round Trip">Round Trip</button>
-        <button type="button" class="trip-btn" data-trip="Airport Transfer">Airport VIP</button>
-      </div>
-
-      <div class="compact-chips-bar">
-        <span class="compact-chip" onclick="fillQuickRoute('Zirakpur / Chandigarh', 'Shimla')">🏔️ Shimla</span>
-        <span class="compact-chip" onclick="fillQuickRoute('Zirakpur / Chandigarh', 'Manali')">❄️ Manali</span>
-        <span class="compact-chip" onclick="fillQuickRoute('Zirakpur / Chandigarh', 'Delhi IGI Airport')">✈️ Delhi IGI</span>
-        <span class="compact-chip" onclick="fillQuickRoute('Zirakpur / Chandigarh', 'Amritsar')">✨ Amritsar</span>
-      </div>
-
-      <form id="bookingForm">
-        <input type="hidden" id="tripTypeInput" name="TripType" value="One Way">
-
-        <div class="compact-field">
-          <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-          <input type="text" id="pickupInput" name="Pickup" placeholder="Pickup City / Airport / Hotel" class="compact-input" required>
-        </div>
-
-        <div class="compact-field">
-          <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M21 3L3 10.53v.98l6.84 2.65L12.48 21h.98L21 3z"/></svg>
-          <input type="text" id="dropInput" name="Drop" placeholder="Drop City (Shimla, Manali, Delhi...)" class="compact-input" required>
-        </div>
-
-        <div class="compact-grid-2">
-          <div class="compact-field">
-            <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 002 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z"/></svg>
-            <input type="date" id="dateInput" name="PickupDate" class="compact-input" required>
+        <div class="hero-trust-grid">
+          <div class="hero-trust-box">
+            <strong>10,000+</strong>
+            <span>Happy Travellers</span>
           </div>
-          <div class="compact-field">
-            <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
-            <select id="passengersInput" name="Passengers" class="compact-input" required>
-              <option value="" disabled selected>Pax</option>
-              <option value="1 - 2 Persons">1-2 Pax</option>
-              <option value="3 - 4 Persons">3-4 Pax</option>
-              <option value="5 - 7 Persons">5-7 Pax</option>
-              <option value="8+ Persons (Urbania)">8+ Group</option>
-            </select>
+          <div class="hero-trust-box">
+            <strong>4.9 ★</strong>
+            <span>Google Rated</span>
+          </div>
+          <div class="hero-trust-box">
+            <strong>24 / 7</strong>
+            <span>Airport Dispatch</span>
           </div>
         </div>
 
-        <div class="compact-grid-2">
-          <div class="compact-field">
-            <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
-            <select id="vehicleInput" name="Vehicle_Type" class="compact-input" required>
-              <option value="" disabled selected>Select Car</option>
-              <option value="Sedan (Swift Dzire)">Swift Dzire</option>
-              <option value="SUV (Maruti Ertiga)">Maruti Ertiga</option>
-              <option value="Hatchback (Toyota Glanza)">Toyota Glanza</option>
-              <option value="MPV (Innova Crysta)">Innova Crysta</option>
-              <option value="Force Urbania Traveller">Force Urbania</option>
-            </select>
-          </div>
-          <div class="compact-field">
-            <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
-            <input type="tel" id="phoneInput" name="Phone" placeholder="Mobile No." class="compact-input" required>
-          </div>
+        <div class="hero-pills-row">
+          <span class="hero-pill-dark">🛡️ Verified Chauffeurs</span>
+          <span class="hero-pill-dark">⏰ On-Time Pickup</span>
+          <span class="hero-pill-dark">📍 VIP Road, Zirakpur</span>
         </div>
-
-        <button type="submit" class="navy-luxury-btn compact-submit-btn">
-          <span>Get Instant Quote</span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
-        </button>
-
-        <div class="compact-perks-footer">
-          <span>✅ Zero Surge</span>
-          <span>🛡️ Sanitized Cabin</span>
-          <span>🎧 24/7 Support</span>
-        </div>
-      </form>
-    </div>
-
-    <!-- Relocated Welcome Text & Badges (Compact & Neat Below Form) -->
-    <div class="relocated-intro-strip popup-card-item">
-      <p class="relocated-intro-text">
-        Welcome to <strong>Khatkar Travel Company</strong>. Experience spotless luxury sedans, SUVs & Force Urbania cruisers driven by verified chauffeurs across North India.
-      </p>
-      <div class="relocated-pills-row">
-        <span class="mini-trust-pill">🛡️ Verified Chauffeurs</span>
-        <span class="mini-trust-pill">⏰ 24/7 Airport Pickup</span>
-        <span class="mini-trust-pill">📍 VIP Road, Zirakpur</span>
       </div>
+
+      <!-- Right Side: Sleek Luxury Booking Card -->
+      <div class="booking-compact-card popup-card-item">
+        <div class="compact-top-badge">
+          <span class="live-dot"></span> Instant VIP Dispatch
+        </div>
+
+        <div style="text-align: center; margin-bottom: 14px; margin-top: 4px;">
+          <h2 style="font-size: 21px; font-weight: 800; color: var(--navy-deepest); margin: 0; font-family: 'Cinzel', serif;">
+            Reserve Your <span class="watery-text">Luxury Cab</span>
+          </h2>
+          <p style="font-size: 11.5px; color: var(--text-muted); margin-top: 3px; font-weight: 600;">
+            60-Second WhatsApp & Call Confirmation
+          </p>
+        </div>
+
+        <div class="compact-trip-tabs">
+          <button type="button" class="trip-btn active" data-trip="One Way">One Way</button>
+          <button type="button" class="trip-btn" data-trip="Round Trip">Round Trip</button>
+          <button type="button" class="trip-btn" data-trip="Airport Transfer">Airport VIP</button>
+        </div>
+
+        <div class="compact-chips-bar">
+          <span class="compact-chip" onclick="fillQuickRoute('Zirakpur / Chandigarh', 'Shimla')">🏔️ Shimla</span>
+          <span class="compact-chip" onclick="fillQuickRoute('Zirakpur / Chandigarh', 'Manali')">❄️ Manali</span>
+          <span class="compact-chip" onclick="fillQuickRoute('Zirakpur / Chandigarh', 'Delhi IGI Airport')">✈️ Delhi IGI</span>
+          <span class="compact-chip" onclick="fillQuickRoute('Zirakpur / Chandigarh', 'Amritsar')">✨ Amritsar</span>
+        </div>
+
+        <form id="bookingForm">
+          <input type="hidden" id="tripTypeInput" name="TripType" value="One Way">
+
+          <div class="compact-field">
+            <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <input type="text" id="pickupInput" name="Pickup" placeholder="Pickup City / Airport / Hotel" class="compact-input" required>
+          </div>
+
+          <div class="compact-field">
+            <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M21 3L3 10.53v.98l6.84 2.65L12.48 21h.98L21 3z"/></svg>
+            <input type="text" id="dropInput" name="Drop" placeholder="Drop City (Shimla, Manali, Delhi...)" class="compact-input" required>
+          </div>
+
+          <div class="compact-grid-2">
+            <div class="compact-field">
+              <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 002 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z"/></svg>
+              <input type="date" id="dateInput" name="PickupDate" class="compact-input" required>
+            </div>
+            <div class="compact-field">
+              <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+              <select id="passengersInput" name="Passengers" class="compact-input" required>
+                <option value="" disabled selected>Pax</option>
+                <option value="1 - 2 Persons">1-2 Pax</option>
+                <option value="3 - 4 Persons">3-4 Pax</option>
+                <option value="5 - 7 Persons">5-7 Pax</option>
+                <option value="8+ Persons (Urbania)">8+ Group</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="compact-grid-2">
+            <div class="compact-field">
+              <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+              <select id="vehicleInput" name="Vehicle_Type" class="compact-input" required>
+                <option value="" disabled selected>Select Car</option>
+                <option value="Sedan (Swift Dzire)">Swift Dzire</option>
+                <option value="SUV (Maruti Ertiga)">Maruti Ertiga</option>
+                <option value="Hatchback (Toyota Glanza)">Toyota Glanza</option>
+                <option value="MPV (Innova Crysta)">Innova Crysta</option>
+                <option value="Force Urbania Traveller">Force Urbania</option>
+              </select>
+            </div>
+            <div class="compact-field">
+              <svg class="field-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+              <input type="tel" id="phoneInput" name="Phone" placeholder="Mobile No." class="compact-input" required>
+            </div>
+          </div>
+
+          <button type="submit" class="navy-luxury-btn compact-submit-btn">
+            <span>Get Instant Quote</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+          </button>
+
+          <div class="compact-perks-footer">
+            <span>✅ Zero Surge</span>
+            <span>🛡️ Sanitized Cabin</span>
+            <span>🎧 24/7 Support</span>
+          </div>
+        </form>
+      </div>
+
     </div>
   </section>
 
-  <!-- FLOATING WHATSAPP & CALL BUTTONS WITH HARDCODED SVG LOGOS (100% VISIBLE ALWAYS) -->
+  <!-- FLOATING WHATSAPP & CALL BUTTONS -->
   <div style="position: fixed; bottom: 24px; right: 20px; display: flex; flex-direction: column; gap: 14px; z-index: 9999; align-items: flex-end;">
-    <!-- WhatsApp Floating Button -->
     <a href="https://wa.me/917696299855?text=Hello%20Khatkar%20Travel%20Company,%20I%20want%20to%20book%20a%20premium%20taxi." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" style="width: 58px; height: 58px; background: #25D366; border-radius: 50%; display: flex; justify-content: center; align-items: center; box-shadow: 0 12px 28px rgba(37,211,102,0.5); text-decoration: none; transition: 0.35s var(--spring-easing); border: 2.5px solid #ffffff;" onmouseover="this.style.transform='scale(1.12)'" onmouseout="this.style.transform='scale(1)'">
       <svg width="31" height="31" viewBox="0 0 448 512" fill="#ffffff">
         <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
       </svg>
     </a>
 
-    <!-- Phone Call Floating Button -->
     <a href="tel:+917696299855" aria-label="Call Khatkar Travel Company" class="navy-luxury-btn" style="width: 58px; height: 58px; border-radius: 50%; display: flex; justify-content: center; align-items: center; text-decoration: none; border: 2.5px solid #ffffff; animation: pulseRing 2.5s infinite;">
       <svg width="25" height="25" viewBox="0 0 24 24" fill="#ffffff">
         <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
@@ -1654,8 +1701,8 @@
     </a>
   </div>
 
-  <!-- Round Auto-Sliding Trending Locations (All 9 Original Destinations Preserved) -->
-  <section class="popup-reveal" style="padding: 40px 20px 60px; text-align: center; max-width: 1240px; margin: 0 auto;">
+  <!-- Round Auto-Sliding Trending Locations -->
+  <section class="popup-reveal" style="padding: 35px 20px 60px; text-align: center; max-width: 1240px; margin: 0 auto;">
     <span class="bc-kicker">North India Gems</span>
     <h2 style="color: var(--navy-deepest); font-size: 36px; margin-bottom: 12px; font-family: 'Cinzel', serif; font-weight: 800;">Trending <span class="watery-text">Destinations</span></h2>
     <p style="color: var(--text-muted); font-size: 16px; margin-bottom: 30px;">Tap any destination circle to explore curated sightseeing packages by Khatkar Travel Company.</p>
@@ -1705,9 +1752,7 @@
     </div>
   </section>
 
-  <!-- =========================================================
-       NEW SECTION 1: WHAT'S YOUR TRAVEL VIBE? (ALL 9 DESTINATIONS)
-       ========================================================= -->
+  <!-- WHAT'S YOUR TRAVEL VIBE? -->
   <section id="travel-vibe" class="bc-section popup-reveal">
     <div class="bc-section-head">
       <span class="bc-kicker">Curated Moods • 9 Signature Destinations</span>
@@ -1723,7 +1768,6 @@
     </div>
 
     <div class="vibe-destinations-grid" id="vibeGrid">
-      <!-- 1. Shimla -->
       <div class="vibe-card popup-card-item" data-vibe="hills">
         <div class="vibe-card-img">
           <img src="3F718C1D-11EE-4842-AD29-6EA4CF1A3087.jpeg" alt="Shimla">
@@ -1740,7 +1784,6 @@
         </div>
       </div>
 
-      <!-- 2. Manali -->
       <div class="vibe-card popup-card-item" data-vibe="hills">
         <div class="vibe-card-img">
           <img src="IMG_3722.jpeg" alt="Manali">
@@ -1757,7 +1800,6 @@
         </div>
       </div>
 
-      <!-- 3. Spiti Valley -->
       <div class="vibe-card popup-card-item" data-vibe="expedition">
         <div class="vibe-card-img">
           <img src="IMG_3891.jpeg" alt="Spiti Valley">
@@ -1774,7 +1816,6 @@
         </div>
       </div>
 
-      <!-- 4. Dalhousie -->
       <div class="vibe-card popup-card-item" data-vibe="hills">
         <div class="vibe-card-img">
           <img src="IMG_3731.jpeg" alt="Dalhousie">
@@ -1791,7 +1832,6 @@
         </div>
       </div>
 
-      <!-- 5. Dehradun -->
       <div class="vibe-card popup-card-item" data-vibe="expedition">
         <div class="vibe-card-img">
           <img src="BD266B34-FEC8-43E3-B520-A0025A333629.jpeg" alt="Dehradun">
@@ -1808,7 +1848,6 @@
         </div>
       </div>
 
-      <!-- 6. Delhi -->
       <div class="vibe-card popup-card-item" data-vibe="heritage">
         <div class="vibe-card-img">
           <img src="IMG_3894.jpeg" alt="Delhi">
@@ -1825,7 +1864,6 @@
         </div>
       </div>
 
-      <!-- 7. Amritsar -->
       <div class="vibe-card popup-card-item" data-vibe="heritage">
         <div class="vibe-card-img">
           <img src="IMG_3895.jpeg" alt="Amritsar">
@@ -1842,7 +1880,6 @@
         </div>
       </div>
 
-      <!-- 8. Mussoorie -->
       <div class="vibe-card popup-card-item" data-vibe="hills">
         <div class="vibe-card-img">
           <img src="IMG_4538.jpeg" alt="Mussoorie">
@@ -1859,7 +1896,6 @@
         </div>
       </div>
 
-      <!-- 9. Jaipur -->
       <div class="vibe-card popup-card-item" data-vibe="heritage">
         <div class="vibe-card-img">
           <img src="IMG_3889.jpeg" alt="Jaipur">
@@ -1878,9 +1914,7 @@
     </div>
   </section>
 
-  <!-- =========================================================
-       NEW SECTION 2: SIMPLE ROYAL ITINERARY (ALL 9 DESTINATIONS)
-       ========================================================= -->
+  <!-- SIMPLE ROYAL ITINERARY -->
   <section id="royal-itinerary" class="bc-section bc-section-navy popup-reveal">
     <div class="bc-section-head">
       <span class="bc-kicker">Interactive Day-By-Day Blueprint</span>
@@ -1888,7 +1922,6 @@
       <p>Tap any of our 9 signature destinations below to preview a thoughtfully crafted royal travel flow from Zirakpur & Chandigarh.</p>
     </div>
 
-    <!-- All 9 Destination Tabs -->
     <div class="itinerary-tabs-scroll">
       <button class="itin-place-btn active" onclick="renderRoyalItinerary('Shimla', this)">Shimla</button>
       <button class="itin-place-btn" onclick="renderRoyalItinerary('Manali', this)">Manali</button>
@@ -1901,11 +1934,10 @@
       <button class="itin-place-btn" onclick="renderRoyalItinerary('Jaipur', this)">Jaipur</button>
     </div>
 
-    <!-- Dynamic Itinerary Showcase Box -->
     <div class="royal-itinerary-display" id="itineraryDisplayBox">
       <div class="itin-header-bar">
         <div>
-          <span id="itinDurationBadge" style="color: var(--gold-accent); font-size: 12px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;">2 Days / 1 Night Royal Plan</span>
+          <span id="itinDurationBadge" style="color: var(--gold-light); font-size: 12px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;">2 Days / 1 Night Royal Plan</span>
           <h3 id="itinPlaceHeading" style="font-size: 28px; color: var(--pure-white); margin-top: 4px;">Shimla — Queen of Hills Royal Escape</h3>
         </div>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
@@ -1936,7 +1968,7 @@
     </div>
   </section>
 
-  <!-- AMAZING TOUR PACKAGES (With Interactive Quick-Preview Popup) -->
+  <!-- AMAZING TOUR PACKAGES -->
   <section class="popup-reveal" id="tours" style="padding: 60px 20px; text-align: center; max-width: 1240px; margin: 0 auto;">
     <div style="margin-bottom: 50px;">
       <span class="bc-kicker">Discover Magical Destinations</span>
@@ -1945,8 +1977,6 @@
     </div>
 
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 32px; text-align: left;">
-
-
       <div class="luxury-tour-card popup-card-item">
         <span class="tour-badge-top">Sacred Yatra</span>
         <button class="tour-quick-btn" onclick="openTourPopup('Mata Vaishno Devi Darshan', 'Peaceful and comfortable family pilgrimage from Chandigarh/Zirakpur right to Katra base camp.', '2 Nights / 3 Days', 'IMG_4538.jpeg', 'tour-details.html?tour=vaishnodevi')" title="Quick Preview">🔍</button>
@@ -1955,7 +1985,7 @@
           <div class="luxury-tour-overlay">
             <h3 style="font-size: 25px; font-weight: 800; margin: 0 0 6px 0;">Vaishno Devi Yatra</h3>
             <p style="font-size: 14px; color: #cbd5e1; margin-bottom: 16px;">A sacred and peaceful divine journey.</p>
-            <span style="color: var(--sky-glow); font-weight: 800; font-size: 14px; display: flex; align-items: center; gap: 8px; text-transform: uppercase; letter-spacing: 1px;">View Full Itinerary →</span>
+            <span style="color: var(--gold-light); font-weight: 800; font-size: 14px; display: flex; align-items: center; gap: 8px; text-transform: uppercase; letter-spacing: 1px;">View Full Itinerary →</span>
           </div>
         </a>
       </div>
@@ -1968,7 +1998,7 @@
           <div class="luxury-tour-overlay">
             <h3 style="font-size: 25px; font-weight: 800; margin: 0 0 6px 0;">Char Dham Yatra</h3>
             <p style="font-size: 14px; color: #cbd5e1; margin-bottom: 16px;">Spiritual quest across holy shrines.</p>
-            <span style="color: var(--sky-glow); font-weight: 800; font-size: 14px; display: flex; align-items: center; gap: 8px; text-transform: uppercase; letter-spacing: 1px;">View Full Itinerary →</span>
+            <span style="color: var(--gold-light); font-weight: 800; font-size: 14px; display: flex; align-items: center; gap: 8px; text-transform: uppercase; letter-spacing: 1px;">View Full Itinerary →</span>
           </div>
         </a>
       </div>
@@ -1981,11 +2011,10 @@
           <div class="luxury-tour-overlay">
             <h3 style="font-size: 25px; font-weight: 800; margin: 0 0 6px 0;">Vrindavan & Mathura</h3>
             <p style="font-size: 14px; color: #cbd5e1; margin-bottom: 16px;">Birthplace of Lord Krishna.</p>
-            <span style="color: var(--sky-glow); font-weight: 800; font-size: 14px; display: flex; align-items: center; gap: 8px; text-transform: uppercase; letter-spacing: 1px;">View Full Itinerary →</span>
+            <span style="color: var(--gold-light); font-weight: 800; font-size: 14px; display: flex; align-items: center; gap: 8px; text-transform: uppercase; letter-spacing: 1px;">View Full Itinerary →</span>
           </div>
         </a>
       </div>
-
     </div>
 
     <div style="margin-top: 55px;">
@@ -1995,9 +2024,7 @@
     </div>
   </section>
 
-  <!-- =========================================================
-       NEW SECTION 3: INSIDE YOUR ROYAL CABIN
-       ========================================================= -->
+  <!-- INSIDE YOUR ROYAL CABIN -->
   <section id="royal-cabin" class="bc-section popup-reveal">
     <div class="bc-section-head">
       <span class="bc-kicker">First-Class Interior Standard</span>
@@ -2050,18 +2077,17 @@
     </div>
   </section>
 
-  <!-- VEHICLE SLIDER (A to Z ALL 5 Original Vehicles Preserved) -->
+  <!-- VEHICLE SLIDER -->
   <section id="fleet" class="popup-reveal" style="width: 100%; max-width: 520px; margin: 60px auto; text-align: center; padding: 0 20px;">
     <span class="bc-kicker">OUR PRESTIGE FLEET</span>
     <h2 style="color: var(--navy-deepest); font-size: 36px; font-weight: 800; margin: 0 0 12px 0; font-family: 'Cinzel', serif;">Travel in <span class="watery-text">Cinematic Luxury</span></h2>
     <p style="color: var(--text-muted); font-size: 15px; margin-bottom: 30px;">Choose from our spotless range of chauffeur-driven vehicles</p>
 
-    <div style="position: relative; width: 100%; height: 520px; overflow: hidden; border-radius: 38px; box-shadow: 0 30px 70px rgba(3, 11, 23, 0.18); border: 2px solid var(--navy-royal); background: var(--pure-white);">
+    <div style="position: relative; width: 100%; height: 520px; overflow: hidden; border-radius: 38px; box-shadow: 0 30px 70px rgba(4, 13, 26, 0.16); border: 2px solid var(--navy-royal); background: var(--pure-white);">
       <div id="sliderTrack" style="display: flex; transition: transform 0.65s var(--spring-easing); height: 100%; width: 100%;">
 
-        <!-- Vehicle 1: Sedan Swift Dzire -->
         <div style="min-width: 100%; height: 100%; box-sizing: border-box; padding: 26px; display: flex; flex-direction: column; justify-content: space-between;">
-          <div style="width: 100%; height: 230px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(7,22,44,0.12);"><img src="IMG_5788.jpeg" alt="Swift Dzire" style="width: 100%; height: 100%; object-fit: cover;"></div>
+          <div style="width: 100%; height: 230px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(9,29,58,0.12);"><img src="IMG_5788.jpeg" alt="Swift Dzire" style="width: 100%; height: 100%; object-fit: cover;"></div>
           <div style="text-align: left; padding: 10px 0;">
             <div style="display:flex; justify-content:space-between; align-items:center;">
               <h3 style="font-size: 25px; font-weight: 800; color: var(--navy-deepest); margin: 0;">Sedan</h3>
@@ -2069,44 +2095,41 @@
             </div>
             <p class="navy-gradient-text" style="font-size: 18px; margin: 4px 0 16px 0;">Swift Dzire</p>
             <div style="display: flex; gap: 10px; margin-bottom: 22px;">
-              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(7,22,44,0.15);">👥 4+1 Seats</span>
-              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(7,22,44,0.15);">❄️ Fully AC</span>
+              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(9,29,58,0.15);">👥 4+1 Seats</span>
+              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(9,29,58,0.15);">❄️ Fully AC</span>
             </div>
             <a href="https://wa.me/917696299855?text=Hello%20Khatkar%20Travel%20Company,%20I%20want%20to%20book%20Sedan%20Swift%20Dzire" target="_blank" rel="noopener" class="navy-luxury-btn" style="display: block; width: 100%; text-align: center; padding: 16px; border-radius: 50px; font-weight: 800; text-decoration: none; font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase;">Select Vehicle</a>
           </div>
         </div>
 
-        <!-- Vehicle 2: SUV Maruti Ertiga -->
         <div style="min-width: 100%; height: 100%; box-sizing: border-box; padding: 26px; display: flex; flex-direction: column; justify-content: space-between;">
-          <div style="width: 100%; height: 230px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(7,22,44,0.12);"><img src="IMG_5789.jpeg" alt="Maruti Ertiga" style="width: 100%; height: 100%; object-fit: cover;"></div>
+          <div style="width: 100%; height: 230px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(9,29,58,0.12);"><img src="IMG_5789.jpeg" alt="Maruti Ertiga" style="width: 100%; height: 100%; object-fit: cover;"></div>
           <div style="text-align: left; padding: 10px 0;">
             <h3 style="font-size: 25px; font-weight: 800; color: var(--navy-deepest); margin: 0;">SUV</h3>
             <p class="navy-gradient-text" style="font-size: 18px; margin: 4px 0 16px 0;">Maruti Ertiga</p>
             <div style="display: flex; gap: 10px; margin-bottom: 22px;">
-              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(7,22,44,0.15);">👥 6+1 Seats</span>
-              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(7,22,44,0.15);">❄️ Fully AC</span>
+              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(9,29,58,0.15);">👥 6+1 Seats</span>
+              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(9,29,58,0.15);">❄️ Fully AC</span>
             </div>
             <a href="https://wa.me/917696299855?text=Hello%20Khatkar%20Travel%20Company,%20I%20want%20to%20book%20SUV%20Maruti%20Ertiga" target="_blank" rel="noopener" class="navy-luxury-btn" style="display: block; width: 100%; text-align: center; padding: 16px; border-radius: 50px; font-weight: 800; text-decoration: none; font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase;">Select Vehicle</a>
           </div>
         </div>
 
-        <!-- Vehicle 3: Hatchback Toyota Glanza -->
         <div style="min-width: 100%; height: 100%; box-sizing: border-box; padding: 26px; display: flex; flex-direction: column; justify-content: space-between;">
-          <div style="width: 100%; height: 230px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(7,22,44,0.12);"><img src="IMG_5790.jpeg" alt="Toyota Glanza" style="width: 100%; height: 100%; object-fit: cover;"></div>
+          <div style="width: 100%; height: 230px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(9,29,58,0.12);"><img src="IMG_5790.jpeg" alt="Toyota Glanza" style="width: 100%; height: 100%; object-fit: cover;"></div>
           <div style="text-align: left; padding: 10px 0;">
             <h3 style="font-size: 25px; font-weight: 800; color: var(--navy-deepest); margin: 0;">Hatchback</h3>
             <p class="navy-gradient-text" style="font-size: 18px; margin: 4px 0 16px 0;">Toyota Glanza</p>
             <div style="display: flex; gap: 10px; margin-bottom: 22px;">
-              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(7,22,44,0.15);">👥 4+1 Seats</span>
-              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(7,22,44,0.15);">❄️ Fully AC</span>
+              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(9,29,58,0.15);">👥 4+1 Seats</span>
+              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(9,29,58,0.15);">❄️ Fully AC</span>
             </div>
             <a href="https://wa.me/917696299855?text=Hello%20Khatkar%20Travel%20Company,%20I%20want%20to%20book%20Hatchback%20Toyota%20Glanza" target="_blank" rel="noopener" class="navy-luxury-btn" style="display: block; width: 100%; text-align: center; padding: 16px; border-radius: 50px; font-weight: 800; text-decoration: none; font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase;">Select Vehicle</a>
           </div>
         </div>
 
-        <!-- Vehicle 4: MPV Innova Crysta -->
         <div style="min-width: 100%; height: 100%; box-sizing: border-box; padding: 26px; display: flex; flex-direction: column; justify-content: space-between;">
-          <div style="width: 100%; height: 230px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(7,22,44,0.12);"><img src="IMG_5791.jpeg" alt="Innova Crysta" style="width: 100%; height: 100%; object-fit: cover;"></div>
+          <div style="width: 100%; height: 230px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(9,29,58,0.12);"><img src="IMG_5791.jpeg" alt="Innova Crysta" style="width: 100%; height: 100%; object-fit: cover;"></div>
           <div style="text-align: left; padding: 10px 0;">
             <div style="display:flex; justify-content:space-between; align-items:center;">
               <h3 style="font-size: 25px; font-weight: 800; color: var(--navy-deepest); margin: 0;">MPV</h3>
@@ -2114,22 +2137,21 @@
             </div>
             <p class="navy-gradient-text" style="font-size: 18px; margin: 4px 0 16px 0;">Innova Crysta</p>
             <div style="display: flex; gap: 10px; margin-bottom: 22px;">
-              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(7,22,44,0.15);">👥 7+1 Seats</span>
-              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(7,22,44,0.15);">❄️ Fully AC</span>
+              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(9,29,58,0.15);">👥 7+1 Seats</span>
+              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(9,29,58,0.15);">❄️ Fully AC</span>
             </div>
             <a href="https://wa.me/917696299855?text=Hello%20Khatkar%20Travel%20Company,%20I%20want%20to%20book%20MPV%20Innova%20Crysta" target="_blank" rel="noopener" class="navy-luxury-btn" style="display: block; width: 100%; text-align: center; padding: 16px; border-radius: 50px; font-weight: 800; text-decoration: none; font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase;">Select Vehicle</a>
           </div>
         </div>
 
-        <!-- Vehicle 5: Tempo Traveller Urbania -->
         <div style="min-width: 100%; height: 100%; box-sizing: border-box; padding: 26px; display: flex; flex-direction: column; justify-content: space-between;">
-          <div style="width: 100%; height: 230px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(7,22,44,0.12);"><img src="IMG_5998.jpeg" alt="Force Urbania" style="width: 100%; height: 100%; object-fit: cover;"></div>
+          <div style="width: 100%; height: 230px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(9,29,58,0.12);"><img src="IMG_5998.jpeg" alt="Force Urbania" style="width: 100%; height: 100%; object-fit: cover;"></div>
           <div style="text-align: left; padding: 10px 0;">
             <h3 style="font-size: 25px; font-weight: 800; color: var(--navy-deepest); margin: 0;">Tempo Traveller</h3>
             <p class="navy-gradient-text" style="font-size: 18px; margin: 4px 0 16px 0;">Force Urbania</p>
             <div style="display: flex; gap: 10px; margin-bottom: 22px;">
-              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(7,22,44,0.15);">🛋️ Pushback Seats</span>
-              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(7,22,44,0.15);">❄️ Fully AC</span>
+              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(9,29,58,0.15);">🛋️ Pushback Seats</span>
+              <span style="background: var(--off-white); color: var(--navy-royal); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; border: 1px solid rgba(9,29,58,0.15);">❄️ Fully AC</span>
             </div>
             <a href="https://wa.me/917696299855?text=Hello%20Khatkar%20Travel%20Company,%20I%20want%20to%20book%20Tempo%20Traveller%20Force%20Urbania" target="_blank" rel="noopener" class="navy-luxury-btn" style="display: block; width: 100%; text-align: center; padding: 16px; border-radius: 50px; font-weight: 800; text-decoration: none; font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase;">Select Vehicle</a>
           </div>
@@ -2157,7 +2179,7 @@
         <div>
           <div class="route-cities">
             <span>Chandigarh</span>
-            <span style="color: var(--sky-glow);">✈️</span>
+            <span style="color: var(--gold-light);">✈️</span>
             <span>Delhi IGI</span>
           </div>
           <p style="font-size: 13px; color: #cbd5e1;">One-Way Highway Express • Sedan / SUV Available</p>
@@ -2170,7 +2192,7 @@
         <div>
           <div class="route-cities">
             <span>Zirakpur</span>
-            <span style="color: var(--sky-glow);">🏔️</span>
+            <span style="color: var(--gold-light);">🏔️</span>
             <span>Shimla</span>
           </div>
           <p style="font-size: 13px; color: #cbd5e1;">Scenic Himalayan Drive • Experienced Hill Driver</p>
@@ -2183,7 +2205,7 @@
         <div>
           <div class="route-cities">
             <span>Chandigarh</span>
-            <span style="color: var(--sky-glow);">❄️</span>
+            <span style="color: var(--gold-light);">❄️</span>
             <span>Manali</span>
           </div>
           <p style="font-size: 13px; color: #cbd5e1;">Direct Four-Lane Tunnel Route • Zero Hidden Cost</p>
@@ -2196,7 +2218,7 @@
         <div>
           <div class="route-cities">
             <span>Zirakpur</span>
-            <span style="color: var(--sky-glow);">✨</span>
+            <span style="color: var(--gold-light);">✨</span>
             <span>Amritsar</span>
           </div>
           <p style="font-size: 13px; color: #cbd5e1;">Golden Temple & Wagah Same-Day / One-Way</p>
@@ -2207,14 +2229,14 @@
     </div>
   </section>
 
-  <!-- Travel Services Section (One Way / Round Trip / Outstation) -->
+  <!-- Travel Services Section -->
   <section class="popup-reveal" style="padding: 40px 20px; text-align: center; max-width: 1180px; margin: 0 auto;">
     <span class="bc-kicker">PREMIUM CHAUFFEUR SERVICES</span>
     <h2 style="font-size: 38px; font-weight: 800; margin: 10px 0 40px; font-family: 'Cinzel', serif; color: var(--navy-deepest);">Experience Travel, <span class="watery-text">Redefined.</span></h2>
 
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; text-align: left;">
       <a href="oneway.html" class="popup-card-item" style="text-decoration: none; color: inherit;">
-        <div style="background: var(--pure-white); border: 1.5px solid rgba(7,22,44,0.08); border-radius: 28px; padding: 38px; height: 100%; transition: 0.45s var(--spring-easing); box-shadow: var(--shadow-luxury);">
+        <div style="background: var(--pure-white); border: 1.5px solid rgba(9,29,58,0.08); border-radius: 28px; padding: 38px; height: 100%; transition: 0.4s var(--spring-easing); box-shadow: var(--shadow-luxury);">
           <div style="width: 60px; height: 60px; border-radius: 18px; background: var(--navy-royal); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 26px; margin-bottom: 22px;">🛣️</div>
           <h3 style="font-size: 22px; font-weight: 800; color: var(--navy-deepest); margin-bottom: 12px;">One Way Trips</h3>
           <p style="font-size: 15px; color: var(--text-muted); line-height: 1.65;">Direct intercity transit with dedicated chauffeurs and zero hidden return fares.</p>
@@ -2222,7 +2244,7 @@
       </a>
 
       <a href="roundtrip.html" class="popup-card-item" style="text-decoration: none; color: inherit;">
-        <div style="background: var(--pure-white); border: 1.5px solid rgba(7,22,44,0.08); border-radius: 28px; padding: 38px; height: 100%; transition: 0.45s var(--spring-easing); box-shadow: var(--shadow-luxury);">
+        <div style="background: var(--pure-white); border: 1.5px solid rgba(9,29,58,0.08); border-radius: 28px; padding: 38px; height: 100%; transition: 0.4s var(--spring-easing); box-shadow: var(--shadow-luxury);">
           <div style="width: 60px; height: 60px; border-radius: 18px; background: var(--navy-royal); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 26px; margin-bottom: 22px;">🔄</div>
           <h3 style="font-size: 22px; font-weight: 800; color: var(--navy-deepest); margin-bottom: 12px;">Round Trip Voyages</h3>
           <p style="font-size: 15px; color: var(--text-muted); line-height: 1.65;">Your private luxury vehicle & guide for complete multi-day holiday bliss.</p>
@@ -2230,7 +2252,7 @@
       </a>
 
       <a href="outstation.html" class="popup-card-item" style="text-decoration: none; color: inherit;">
-        <div style="background: var(--pure-white); border: 1.5px solid rgba(7,22,44,0.08); border-radius: 28px; padding: 38px; height: 100%; transition: 0.45s var(--spring-easing); box-shadow: var(--shadow-luxury);">
+        <div style="background: var(--pure-white); border: 1.5px solid rgba(9,29,58,0.08); border-radius: 28px; padding: 38px; height: 100%; transition: 0.4s var(--spring-easing); box-shadow: var(--shadow-luxury);">
           <div style="width: 60px; height: 60px; border-radius: 18px; background: var(--navy-royal); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 26px; margin-bottom: 22px;">🚘</div>
           <h3 style="font-size: 22px; font-weight: 800; color: var(--navy-deepest); margin-bottom: 12px;">Outstation Booking</h3>
           <p style="font-size: 15px; color: var(--text-muted); line-height: 1.65;">Flexible, comfortable long-distance outstation rides tailored to your family schedule.</p>
@@ -2259,7 +2281,7 @@
     </div>
   </section>
 
-  <!-- Khatkar Travel Company - 8 Tour Features -->
+  <!-- Khatkar Travel Company - Tour Features -->
   <section class="bc-section popup-reveal" id="tour-features">
     <div class="bc-section-head">
       <span class="bc-kicker">Khatkar Travel Company</span>
@@ -2309,7 +2331,7 @@
   <section class="popup-reveal" id="bc-stats" style="padding: 0 20px;">
     <div class="premium-stats-wrapper">
       <div style="text-align: center; position: relative; z-index: 2;">
-        <span style="color: var(--sky-glow); font-size: 13px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase;">TRUSTED TRAVEL PARTNER</span>
+        <span style="color: var(--gold-light); font-size: 13px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase;">TRUSTED TRAVEL PARTNER</span>
         <h2 class="watery-text-light" style="font-size: 40px; margin: 12px 0; font-family: 'Cinzel', serif;">Khatkar Travel Company Stats</h2>
         <p style="color: #cbd5e1; font-size: 16px; max-width: 600px; margin: 0 auto;">Numbers that reflect our growing luxury travel community.</p>
       </div>
@@ -2431,14 +2453,19 @@
     </div>
   </section>
 
-  <!-- Footer -->
+  <!-- Footer (With Updated Logo IMG_2637.jpeg) -->
   <footer class="bc-footer-new">
     <div class="bc-footer-grid">
       <div>
-        <div class="watery-text-light" style="font-family:'Cinzel',serif;font-size:24px;font-weight:800;margin-bottom:12px;">KHATKAR TRAVEL COMPANY</div>
-        <div style="font-size: 12px; font-weight: 800; color: var(--sky-glow); letter-spacing: 3.5px; margin-top: -6px; margin-bottom: 18px;">ZIRAKPUR • PUNJAB</div>
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
+          <img src="IMG_2637.jpeg" alt="Khatkar Travel Company Logo" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold-accent);">
+          <div>
+            <div class="watery-text-light" style="font-family:'Cinzel',serif;font-size:21px;font-weight:800;line-height:1.2;">KHATKAR TRAVEL COMPANY</div>
+            <div style="font-size: 11px; font-weight: 800; color: var(--gold-light); letter-spacing: 3px; margin-top: 2px;">ZIRAKPUR • PUNJAB</div>
+          </div>
+        </div>
         <p style="font-size:14px;line-height:1.7;color:#94a3b8;margin-bottom:18px;">Premium taxi, executive chauffeur and luxury tour services with comfort, safety and 24/7 support across North India.</p>
-        <a href="https://maps.app.goo.gl/BT2hQeqiAPZ7Mpxo9?g_st=awb" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; color: var(--sky-glow); font-weight: 700;">📍 Open on Google Maps ➔</a>
+        <a href="https://maps.app.goo.gl/BT2hQeqiAPZ7Mpxo9?g_st=awb" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; color: var(--gold-light); font-weight: 700;">📍 Open on Google Maps ➔</a>
       </div>
       <div>
         <h3>Quick Links</h3>
@@ -2468,12 +2495,12 @@
     <div class="bc-footer-bottom">© 2026 Khatkar Travel Company. All rights reserved. | Office No. 08, VIP Road, opposite Rail Vihar, Zirakpur, Punjab 140603</div>
   </footer>
 
-  <!-- Fullscreen Mobile Menu Popup -->
+  <!-- Fullscreen Mobile Menu Popup (Updated Logo IMG_2637.jpeg) -->
   <div id="mobileNavMenu" class="luxury-modal-backdrop" onclick="if(event.target===this) closeMenu()">
     <div class="luxury-modal-box" style="text-align: left;">
-      <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(7,22,44,0.1); padding-bottom: 22px; margin-bottom: 25px;">
+      <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(9,29,58,0.1); padding-bottom: 22px; margin-bottom: 25px;">
         <div style="display: flex; align-items: center; gap: 12px;">
-          <img src="IMG_5388.jpeg" alt="Logo" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid var(--navy-royal);">
+          <img src="IMG_2637.jpeg" alt="Khatkar Travel Company Logo" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold-accent);">
           <div>
             <h3 class="watery-text" style="font-size: 17px; font-weight: 800; margin: 0;">Khatkar Travel Company</h3>
             <span style="display:block; font-size: 10.5px; letter-spacing: 2px; color: var(--royal-accent); font-weight: 800;">ZIRAKPUR</span>
@@ -2496,12 +2523,12 @@
   <!-- INTERACTIVE POPUP 1: BOOKING CONFIRMATION MODAL -->
   <div id="bookingPopupModal" class="luxury-modal-backdrop" onclick="if(event.target===this) closeBookingPopup()">
     <div class="luxury-modal-box">
-      <div style="width: 72px; height: 72px; border-radius: 50%; background: var(--navy-royal); color: var(--gold-accent); display: flex; align-items: center; justify-content: center; font-size: 32px; margin: 0 auto 20px; box-shadow: 0 12px 30px rgba(7,22,44,0.3);">
+      <div style="width: 72px; height: 72px; border-radius: 50%; background: var(--navy-royal); color: var(--gold-accent); display: flex; align-items: center; justify-content: center; font-size: 32px; margin: 0 auto 20px; box-shadow: 0 12px 30px rgba(9,29,58,0.3);">
         ✓
       </div>
       <h3 style="font-size: 24px; color: var(--navy-deepest); margin-bottom: 8px;">Ride Request Ready!</h3>
       <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 22px;">Review your luxury trip summary below & send to Khatkar Travel Company dispatch on WhatsApp:</p>
-      <div id="bookingSummaryBox" style="background: var(--off-white); padding: 18px; border-radius: 20px; text-align: left; font-size: 14px; line-height: 1.8; color: var(--navy-deepest); margin-bottom: 24px; border: 1px solid rgba(7,22,44,0.1);"></div>
+      <div id="bookingSummaryBox" style="background: var(--off-white); padding: 18px; border-radius: 20px; text-align: left; font-size: 14px; line-height: 1.8; color: var(--navy-deepest); margin-bottom: 24px; border: 1px solid rgba(9,29,58,0.1);"></div>
       <div style="display: flex; gap: 12px;">
         <button onclick="closeBookingPopup()" style="flex: 1; padding: 15px; border-radius: 50px; border: 1.5px solid var(--navy-royal); background: transparent; color: var(--navy-royal); font-weight: 800; cursor: pointer;">Edit</button>
         <a id="whatsappConfirmLink" href="#" target="_blank" rel="noopener" class="navy-luxury-btn" style="flex: 2; padding: 15px; border-radius: 50px; text-decoration: none; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 8px;">
@@ -2529,7 +2556,6 @@
 
   <!-- SCRIPTS -->
   <script>
-    // 1. Loading Screen Hide & Default Date
     window.addEventListener("load", function () {
       const dateInput = document.getElementById("dateInput");
       if (dateInput) {
@@ -2541,10 +2567,9 @@
           loader.style.opacity = "0";
           loader.style.visibility = "hidden";
         }
-      }, 950);
+      }, 900);
     });
 
-    // 2. Background Slideshow
     const bgSlides = document.querySelectorAll('.bg-slide');
     let currentBgIndex = 0;
     setInterval(() => {
@@ -2553,7 +2578,6 @@
       bgSlides[currentBgIndex].classList.add('active');
     }, 4200);
 
-    // 3. Trip Type Toggle & Quick Route Chips
     document.querySelectorAll('.trip-btn').forEach(button => {
       button.addEventListener('click', function () {
         document.querySelectorAll('.trip-btn').forEach(btn => btn.classList.remove('active'));
@@ -2567,7 +2591,6 @@
       document.getElementById('dropInput').value = drop;
     }
 
-    // 4. Booking Form Popup Modal + WhatsApp Integration (+91 76962 99855)
     document.getElementById('bookingForm').addEventListener('submit', function (e) {
       e.preventDefault();
       const trip = document.getElementById('tripTypeInput').value;
@@ -2606,7 +2629,6 @@
       document.getElementById('bookingPopupModal').classList.remove('show');
     }
 
-    // 5. Filter What's Your Travel Vibe (All 9 Destinations)
     function filterVibe(category, btn) {
       document.querySelectorAll('.vibe-tab-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -2619,7 +2641,6 @@
       });
     }
 
-    // 6. Simple Royal Itinerary Data & Switcher (All 9 Places)
     const royalItinerariesData = {
       'Shimla': {
         duration: '2 Days / 1 Night Royal Plan',
@@ -2743,7 +2764,6 @@
       document.getElementById('itinWhatsappBtn').href = `https://wa.me/917696299855?text=${waMsg}`;
     }
 
-    // 7. Tour Quick-View Popup Modal
     function openTourPopup(title, desc, duration, img, link) {
       document.getElementById('tourPopupTitle').textContent = title;
       document.getElementById('tourPopupDesc').textContent = desc;
@@ -2757,7 +2777,6 @@
       document.getElementById('tourPopupModal').classList.remove('show');
     }
 
-    // 8. Trending Locations Auto-Scroll
     const scrollContainer = document.getElementById("scrollContainer");
     function scrollLeftBtn() { if (scrollContainer) scrollContainer.scrollBy({ left: -280, behavior: 'smooth' }); }
     function scrollRightBtn() { if (scrollContainer) scrollContainer.scrollBy({ left: 280, behavior: 'smooth' }); }
@@ -2772,7 +2791,6 @@
       }
     }, 3200);
 
-    // 9. Vehicle Slider (5 Vehicles)
     let vehicleIndex = 0;
     const totalVehicleSlides = 5;
     function moveVehicleSlide(direction) {
@@ -2783,17 +2801,14 @@
     }
     setInterval(() => { moveVehicleSlide(1); }, 4800);
 
-    // 10. FAQ Accordion Toggle
     function toggleFaq(btn) {
       const item = btn.parentElement;
       item.classList.toggle('open');
     }
 
-    // 11. Mobile Menu Open/Close
     function openMenu() { document.getElementById('mobileNavMenu').classList.add('show'); }
     function closeMenu() { document.getElementById('mobileNavMenu').classList.remove('show'); }
 
-    // 12. Global 3D Spring Popup Observer (Triggers on Scroll)
     document.addEventListener("DOMContentLoaded", function () {
       const popupObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
@@ -2803,7 +2818,7 @@
             childCards.forEach((card, index) => {
               setTimeout(() => {
                 card.classList.add('active');
-              }, index * 95);
+              }, index * 90);
             });
           }
         });
@@ -2811,7 +2826,6 @@
 
       document.querySelectorAll('.popup-reveal').forEach(el => popupObserver.observe(el));
 
-      // Stats Counter Observer
       const counters = document.querySelectorAll(".bc-stat-number");
       const runCounter = (el) => {
         const target = Number(el.dataset.target || 0);
