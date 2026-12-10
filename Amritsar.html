@@ -24,8 +24,8 @@
       --off-white: #f4f7fb;
       --text-dark: #07162c;
       --text-muted: #52637a;
-      --shadow-luxury: 0 25px 60px rgba(3, 11, 23, 0.10);
-      --shadow-navy-glow: 0 20px 50px rgba(7, 22, 44, 0.35);
+      --shadow-luxury: 0 25px 60px rgba(3, 11, 23, 0.12);
+      --shadow-navy-glow: 0 18px 40px rgba(7, 22, 44, 0.35);
       --spring-easing: cubic-bezier(0.34, 1.56, 0.64, 1);
       --smooth-easing: cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -42,6 +42,50 @@
     }
 
     h1, h2, h3, h4, .serif-font { font-family: 'Cinzel', serif; }
+
+    /* Two-Color Watery Text Animations */
+    @keyframes wateryFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .watery-text {
+      background: linear-gradient(
+        110deg,
+        var(--navy-deepest) 0%,
+        var(--royal-accent) 28%,
+        #0284c7 48%,
+        var(--sky-glow) 55%,
+        var(--royal-accent) 75%,
+        var(--navy-deepest) 100%
+      );
+      background-size: 240% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: wateryFlow 4.5s ease-in-out infinite;
+      font-weight: 800;
+      display: inline-block;
+    }
+
+    .watery-text-light {
+      background: linear-gradient(
+        110deg,
+        #ffffff 0%,
+        var(--sky-glow) 30%,
+        #7dd3fc 50%,
+        #ffffff 70%,
+        var(--sky-glow) 100%
+      );
+      background-size: 240% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: wateryFlow 4.5s ease-in-out infinite;
+      font-weight: 800;
+      display: inline-block;
+    }
 
     .gold-gradient-text {
       background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d4af37 100%);
@@ -78,23 +122,24 @@
     .navy-luxury-btn:hover::after { left: 140%; }
     .navy-luxury-btn:hover { transform: translateY(-4px) scale(1.03); box-shadow: 0 20px 40px rgba(7, 22, 44, 0.45); }
 
+    /* Scroll & Popup Animations */
     .popup-reveal {
       opacity: 0;
-      transform: scale(0.88) translateY(35px);
-      transition: opacity 0.75s var(--smooth-easing), transform 0.85s var(--spring-easing);
+      transform: scale(0.92) translateY(28px);
+      transition: opacity 0.65s var(--smooth-easing), transform 0.75s var(--spring-easing);
       will-change: opacity, transform;
     }
     .popup-reveal.active { opacity: 1; transform: scale(1) translateY(0); }
 
     .popup-card-item {
       opacity: 0;
-      transform: scale(0.82) translateY(28px);
-      transition: opacity 0.65s var(--smooth-easing), transform 0.8s var(--spring-easing);
+      transform: scale(0.9) translateY(22px);
+      transition: opacity 0.55s var(--smooth-easing), transform 0.65s var(--spring-easing);
     }
     .popup-card-item.active { opacity: 1; transform: scale(1) translateY(0); }
 
     @keyframes modalPopIn {
-      0% { opacity: 0; transform: scale(0.68) translateY(40px); }
+      0% { opacity: 0; transform: scale(0.7) translateY(40px); }
       100% { opacity: 1; transform: scale(1) translateY(0); }
     }
 
@@ -109,6 +154,13 @@
       100% { box-shadow: 0 0 0 0 rgba(7, 22, 44, 0); }
     }
 
+    @keyframes pulseWhatsApp {
+      0% { box-shadow: 0 10px 25px rgba(37, 211, 102, 0.45), 0 0 0 0 rgba(37, 211, 102, 0.5); }
+      70% { box-shadow: 0 10px 25px rgba(37, 211, 102, 0.45), 0 0 0 14px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 10px 25px rgba(37, 211, 102, 0.45), 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+
+    /* Floating WhatsApp & Call Dock */
     .floating-contact-dock {
       position: fixed;
       bottom: 24px;
@@ -128,20 +180,29 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      box-shadow: 0 12px 30px rgba(37,211,102,0.45);
       text-decoration: none;
-      border: 2.5px solid #fff;
-      animation: gentleFloat 3.2s ease-in-out infinite;
+      border: 2.5px solid #ffffff;
+      animation: gentleFloat 3.2s ease-in-out infinite, pulseWhatsApp 2.6s infinite;
+      transition: transform 0.3s var(--spring-easing);
     }
 
     .float-btn-call {
       width: 54px;
       height: 54px;
       border-radius: 50%;
-      border: 2.5px solid #fff;
-      animation: gentleFloat 3.2s ease-in-out 1.6s infinite, pulseRing 2.5s infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      border: 2.5px solid #ffffff;
+      animation: gentleFloat 3.2s ease-in-out 1.6s infinite, pulseRing 2.6s infinite;
+      transition: transform 0.3s var(--spring-easing);
     }
 
+    .float-btn-wa:hover,
+    .float-btn-call:hover { transform: scale(1.14) !important; }
+
+    /* Navbar */
     nav {
       position: fixed !important;
       top: 15px !important;
@@ -150,7 +211,7 @@
       width: 94% !important;
       max-width: 1240px;
       z-index: 1000 !important;
-      background: rgba(255, 255, 255, 0.94) !important;
+      background: rgba(255, 255, 255, 0.95) !important;
       backdrop-filter: blur(25px);
       -webkit-backdrop-filter: blur(25px);
       padding: 12px 24px !important;
@@ -158,11 +219,18 @@
       justify-content: space-between;
       align-items: center;
       border-radius: 60px;
-      box-shadow: 0 15px 40px rgba(3, 11, 23, 0.12);
+      box-shadow: 0 12px 32px rgba(3, 11, 23, 0.1);
       border: 1px solid rgba(7, 22, 44, 0.12);
     }
 
-    .brand-logo-img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold-accent); }
+    .brand-logo-img {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--navy-royal);
+      box-shadow: 0 4px 12px rgba(7, 22, 44, 0.2);
+    }
 
     .back-home-pill {
       display: inline-flex; align-items: center; gap: 8px; background: var(--off-white);
@@ -172,6 +240,7 @@
     }
     .back-home-pill:hover { background: var(--navy-royal); color: var(--pure-white); transform: translateX(-4px); }
 
+    /* Hero */
     .amritsar-hero { max-width: 1240px; margin: 10px auto 40px; padding: 0 20px; }
     .amritsar-hero-card {
       position: relative; border-radius: 42px; overflow: hidden; min-height: 540px;
@@ -344,7 +413,7 @@
       animation: modalPopIn 0.5s var(--spring-easing) forwards;
     }
 
-    .bc-footer-new { background: var(--navy-deepest); color: #cbd5e1; padding: 75px 25px 35px; margin-top: 70px; border-top: 4px solid var(--gold-accent); }
+    .bc-footer-new { background: var(--navy-deepest); color: #cbd5e1; padding: 75px 25px 35px; margin-top: 70px; border-top: 4px solid var(--navy-royal); }
     .bc-footer-grid { max-width: 1180px; margin: auto; display: grid; grid-template-columns: 1.3fr 1fr 1fr 1.2fr; gap: 40px; }
     .bc-footer-new h3 { color: var(--pure-white); font-size: 18px; margin: 0 0 20px; border-bottom: 2px solid var(--sky-glow); padding-bottom: 10px; display: inline-block; }
     .bc-footer-new a { display: block; color: #94a3b8; text-decoration: none; font-size: 14px; margin: 12px 0; transition: 0.3s; }
@@ -362,7 +431,7 @@
     <a href="index.html" style="display: flex; align-items: center; text-decoration: none; gap: 12px;">
       <img src="IMG_2637.jpeg" alt="Khatkar Travel Company Logo" class="brand-logo-img">
       <div style="display: flex; flex-direction: column;">
-        <span style="color: var(--navy-deepest); font-weight: 900; font-size: 17px; font-family: 'Cinzel', serif; line-height: 1.1;">Khatkar Travel Company</span>
+        <span class="watery-text" style="font-weight: 900; font-size: 17px; font-family: 'Cinzel', serif; line-height: 1.1;">Khatkar Travel Company</span>
         <span style="font-size: 10px; letter-spacing: 2.5px; color: var(--royal-accent); font-weight: 800;">ZIRAKPUR</span>
       </div>
     </a>
@@ -388,7 +457,7 @@
           <div class="hero-tag">
             <i class="fas fa-place-of-worship" style="color: var(--gold-accent);"></i> Spiritual & Patriotic • Royal Chauffeur Tour
           </div>
-          <h1>Amritsar Golden Temple <span class="gold-gradient-text">& Wagah Border</span></h1>
+          <h1>Amritsar Golden Temple <span class="watery-text-light">& Wagah Border</span></h1>
           <p style="color: #e2e8f0; font-size: 16px; line-height: 1.75; margin-bottom: 24px;">
             Experience soulful Golden Temple darshan, Jallianwala Bagh heritage, and the high-energy Wagah Border retreat ceremony in our spotless luxury cabs.
           </p>
@@ -455,7 +524,7 @@
   <section class="bc-section popup-reveal" id="amritsar-spots">
     <div class="bc-section-head">
       <span class="bc-kicker">Must-Visit Attractions</span>
-      <h2>Top Sightseeing Spots in Amritsar</h2>
+      <h2>Top Sightseeing Spots in <span class="watery-text">Amritsar</span></h2>
       <p>Tap any attraction card below to open its <strong>Interactive Sightseeing Popup</strong>.</p>
     </div>
 
@@ -510,7 +579,7 @@
   <section class="bc-section bc-section-navy popup-reveal">
     <div class="bc-section-head">
       <span class="bc-kicker">Zirakpur & Chandigarh to Amritsar</span>
-      <h2>Select Your Luxury Cab for Amritsar</h2>
+      <h2>Select Your Luxury Cab for <span class="watery-text-light">Amritsar</span></h2>
       <p>Transparent and updated market pricing with verified expressway chauffeurs.</p>
     </div>
 
@@ -587,7 +656,7 @@
   <section class="bc-section popup-reveal">
     <div class="bc-section-head">
       <span class="bc-kicker">Curated Travel Plan</span>
-      <h2>2-Day Royal Amritsar & Wagah Itinerary</h2>
+      <h2>2-Day Royal Amritsar & <span class="watery-text">Wagah Itinerary</span></h2>
       <p>Spiritual and patriotic weekend tour starting from Zirakpur / Chandigarh.</p>
     </div>
 
@@ -613,7 +682,7 @@
   <section class="bc-section popup-reveal" id="amritsar-book">
     <div class="bc-section-head" style="margin-bottom: 35px;">
       <span class="bc-kicker">Instant Reservation</span>
-      <h2>Book Your Amritsar Cab Now</h2>
+      <h2>Book Your <span class="watery-text">Amritsar Cab</span> Now</h2>
       <p>Fill out your details below to send your booking enquiry directly to our team.</p>
     </div>
 
@@ -666,7 +735,7 @@
     </div>
   </section>
 
-  <!-- Floating Contact Buttons -->
+  <!-- Floating WhatsApp & Call Buttons -->
   <div class="floating-contact-dock">
     <a href="https://wa.me/917696299855?text=Hello,%20I%20want%20to%20book%20an%20Amritsar%20tour%20cab." target="_blank" rel="noopener" aria-label="WhatsApp" class="float-btn-wa">
       <i class="fab fa-whatsapp" style="color: white; font-size: 28px;"></i>
@@ -676,14 +745,14 @@
     </a>
   </div>
 
-  <!-- COMPLETE FOOTER (Updated Logo IMG_2637.jpeg) -->
+  <!-- COMPLETE FOOTER (Updated Logo IMG_2637.jpeg + Watery Heading) -->
   <footer class="bc-footer-new">
     <div class="bc-footer-grid">
       <div>
         <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
           <img src="IMG_2637.jpeg" alt="Khatkar Travel Company Logo" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid var(--gold-accent);">
           <div>
-            <div style="font-family:'Cinzel',serif;font-size:21px;font-weight:800;color:var(--pure-white);line-height:1.15;">KHATKAR TRAVEL COMPANY</div>
+            <div class="watery-text-light" style="font-family:'Cinzel',serif;font-size:21px;font-weight:800;line-height:1.15;">KHATKAR TRAVEL COMPANY</div>
             <div style="font-size: 11px; font-weight: 800; color: var(--sky-glow); letter-spacing: 3.5px; margin-top: 2px;">ZIRAKPUR</div>
           </div>
         </div>
